@@ -11,8 +11,8 @@ const app = express();
 // CORS
 app.use(
   cors({
-    origin: process.env.CLIENT_ORIGIN?.split(",") || ["http://localhost:5173"],
-    credentials: false
+    origin: process.env.CORS_ORIGIN?.split(",") || ["http://localhost:5173"],
+    credentials: true
   })
 );
 app.use(morgan("dev"));
